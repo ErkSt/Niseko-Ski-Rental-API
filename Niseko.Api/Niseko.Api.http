@@ -1,0 +1,6 @@
+@Niseko.Api_HostAddress = http://localhost:5273
+
+GET {{Niseko.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
